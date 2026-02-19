@@ -1,0 +1,10 @@
+^C:\USERS\PREET\DOCUMENTS\CODES\ENGINE\BUILD\CMAKEFILES\A674010CBD79B4BD173A35477C821BBB\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/preet/Documents/Codes/engine -BC:/Users/preet/Documents/Codes/engine/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/preet/Documents/Codes/engine/build/engine.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

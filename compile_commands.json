@@ -1,0 +1,19 @@
+[
+  {
+    "directory": "C:/Users/preet/Documents/Codes/engine",
+    "file": "src/main.cpp",
+    "output": "main.o",
+    "arguments": [
+      "C:/msys64/ucrt64/bin/clang++.exe",
+      "-xc++",
+      "-I",
+      "C:/Users/preet/Documents/Other/vcpkg/installed/x64-windows/include",
+      "src/main.cpp",
+      "-o",
+      "main.o",
+      "--driver-mode=g++",
+      "-c",
+      "--target=x86_64-w64-windows-gnu"
+    ]
+  }
+]
