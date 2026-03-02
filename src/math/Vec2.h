@@ -1,5 +1,6 @@
 #include <cmath>
 #include <stdexcept>
+#include <algorithm>
 #pragma once
 
 namespace math {
@@ -44,9 +45,16 @@ namespace math {
     float vecDot(const Vec2& a, const Vec2& b){
         return a.x*b.x + a.y*b.y;
     }
+
     Vec2 vecCross(const Vec2&a, const Vec2& b){
         return Vec2{a.x * b.x, a.y * b.y};
     }
 
+    Vec2 clamp(math::Vec2 D, const Vec2 &min, const Vec2 &max){
+        return Vec2(
+            std::max(min.x, std::min(max.x, D.x)),
+            std::max(min.y, std::min(max.y, D.y))
+        );
+    }
 
 }
