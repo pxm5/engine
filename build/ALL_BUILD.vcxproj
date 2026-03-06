@@ -178,6 +178,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <Project>{F749E78A-E901-3A3A-800D-3F95AE4E3839}</Project>
       <Name>engine</Name>
     </ProjectReference>
+    <ProjectReference Include="C:\Users\preet\Documents\Codes\engine\build\pingpong.vcxproj">
+      <Project>{7689D876-5A9A-3A30-A3D3-6D30FA0DFE11}</Project>
+      <Name>pingpong</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

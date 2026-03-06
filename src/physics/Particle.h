@@ -41,7 +41,7 @@ namespace physics {
             this->vel -= norm * 2 * (vn);
         }
 
-        math::Vec2 step(){
+        math::Vec2 step() {
             float a_y = -accf.y/mass;
             float a_x = accf.x/mass;
 
@@ -94,7 +94,5 @@ namespace physics {
 
         return convert(D_prime).length() < circle.getRadius();
     }
-
-
 
 }
